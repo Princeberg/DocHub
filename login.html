@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connexion à DocumentHub - Gestion documentaire sécurisée">
+    <link rel="icon" type="image/jpeg" href="images/favicon.png">
+    <link rel="shortcut icon" type="image/jpeg" href="images/favicon.png">
+    <title>Page de connexion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/login.css">
+</head>
+<body>
+    <main class="login-shell">
+        <a href="index.html" class="back-link">
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16">
+                <path d="M19 12H5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Retour à l'accueil
+        </a>
+
+        <div class="login-header">
+            <div class="login-brand">
+                <span class="brand-mark" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                </span>
+                <span>DocHub</span>
+            </div>
+            <h1>Connexion</h1>
+            <p>Accédez à votre espace documentaire sécurisé</p>
+        </div>
+
+        <form class="login-form" id="loginForm" action="Dashboard/index.php" method="post" novalidate>
+            <div class="form-group">
+                <label for="email">Adresse email</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    placeholder="exemple@organisation.com" 
+                    required
+                    autocomplete="email"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mot de passe</label>
+                <input 
+                    type="password" 
+                    id="password" 
+                    name="password" 
+                    placeholder="••••••••••••••" 
+                    required
+                    autocomplete="current-password"
+                    minlength="6"
+                >
+            </div>
+
+            <div class="form-options">
+                <label>
+                    <input type="checkbox" name="remember" id="remember">
+                    Se souvenir de moi
+                </label>
+                <a href="#">Mot de passe oublié ?</a>
+            </div>
+
+            <button type="submit" class="button button-dark button-large" id="loginButton">
+                Se connecter
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h13" />
+                    <path d="M13 6l6 6-6 6" />
+                </svg>
+            </button>
+        </form>
+
+        <div class="login-footer">
+             <a href="#">Contacter l'administrateur</a>
+        </div>
+    </main>
+
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+            <div class="popup-icon" id="popupIcon">
+            </div>
+            <h3 id="popupTitle">Erreur</h3>
+            <p id="popupMessage">Une erreur est survenue.</p>
+            <button class="popup-button" id="popupButton">Compris</button>
+        </div>
+    </div>
+    <!-- <script src="js/login.js"></script> -->
+</body>
+</html>
