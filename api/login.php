@@ -164,7 +164,7 @@ try {
                 'id' => $result['user']['id'],
                 'email' => $result['user']['email'],
             ],
-            'redirect' => 'Dashboard/index.html'
+            'redirect' => 'Employé/index.html'
         ];
         
         http_response_code(200);
